@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Key Press Detector</title>
+<style>
+    * {
+        margin: 0;
+        padding: 0;
+        box-sizing: border-box;
+        font-family: Arial, sans-serif;
+    }
+
+    body {
+        height: 100vh;
+        display: flex;
+        justify-content: center;
+        align-items: center;
+        background: #111;
+        color: white;
+    }
+
+    #key {
+        font-size: 4rem;
+        padding: 40px 60px;
+        border: 3px solid white;
+        border-radius: 20px;
+        user-select: none;
+    }
+</style>
+</head>
+<body>
+
+<div id="key"></div>
+
+<script>
+const keyBox = document.getElementById("key");
+
+document.addEventListener("keydown", (e) => {
+    keyBox.textContent = `${e.key}`;
+});
+</script>
+
+</body>
+</html>
